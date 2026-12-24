@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mintneststudio.github.io/rechnerportal/sitemap.xml
